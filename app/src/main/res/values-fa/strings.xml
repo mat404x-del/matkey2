@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MatKey</string>
+    <string name="app_tagline">کیبورد حرفه‌ای و شخصی‌سازی‌پذیر</string>
+    <string name="enable_keyboard">فعال‌سازی کیبورد</string>
+    <string name="select_default">انتخاب به‌عنوان پیش‌فرض</string>
+    <string name="open_settings">تنظیمات MatKey</string>
+    <string name="theme_editor">ویرایشگر تم</string>
+    <string name="how_to_enable">برای استفاده از MatKey:\n۱. روی «فعال‌سازی کیبورد» بزنید\n۲. MatKey را روشن کنید\n۳. سپس آن را به‌عنوان کیبورد پیش‌فرض انتخاب کنید</string>
+    <string name="settings_title">تنظیمات</string>
+    <string name="section_appearance">ظاهر</string>
+    <string name="section_typing">تایپ</string>
+    <string name="section_sound">صدا و لرزش</string>
+    <string name="section_privacy">حریم خصوصی</string>
+    <string name="section_about">درباره</string>
+    <string name="theme">تم</string>
+    <string name="key_height">ارتفاع کلیدها</string>
+    <string name="show_number_row">ردیف اعداد</string>
+    <string name="sound_on_key">صدای کلید</string>
+    <string name="vibrate_on_key">لرزش کلید</string>
+    <string name="learning">یادگیری الگوی تایپ (محلی)</string>
+    <string name="background_image">تصویر پس‌زمینه</string>
+    <string name="clear_background">حذف پس‌زمینه</string>
+    <string name="import_sticker">افزودن استیکر شخصی</string>
+    <string name="privacy_note">هیچ متن تایپ‌شده‌ای به سرور ارسال نمی‌شود. همه داده‌ها روی دستگاه شما می‌مانند.</string>
+    <string name="version">نسخه ۱.۱.۰</string>
+    <string name="emoji">ایموجی</string>
+    <string name="stickers">استیکر</string>
+    <string name="recent">اخیر</string>
+    <string name="favorites">علاقه‌مندی‌ها</string>
+    <string name="search_emoji">جست‌وجوی ایموجی…</string>
+    <string name="no_stickers">هنوز استیکری ندارید</string>
+    <string name="sticker_sent">استیکر ارسال شد</string>
+    <string name="sticker_not_supported">این برنامه از دریافت تصویر پشتیبانی نمی‌کند</string>
+</resources>

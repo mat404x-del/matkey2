@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mat_bg">#0B0B14</color>
+    <color name="mat_surface">#161625</color>
+    <color name="mat_primary">#7C5CFF</color>
+    <color name="mat_accent">#00E5C8</color>
+    <color name="mat_text">#F2F0FF</color>
+    <color name="mat_text_secondary">#B9B3D9</color>
+    <color name="mat_key_bg">#222233</color>
+    <color name="mat_key_special">#2C2C44</color>
+</resources>
